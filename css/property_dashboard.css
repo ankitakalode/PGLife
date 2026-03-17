@@ -1,0 +1,150 @@
+.main-1 {
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.Profile-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Profile-content-1 {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    box-shadow: none;
+    background: none;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.30);
+}
+
+.Profile-content-1 i {
+    font-size: 70px;
+    color: #666;
+}
+
+.content-2 {
+    padding-right: 250px;
+}
+.content-2 h4 {
+    margin: 0;
+    height: 70px;
+}
+
+.content-2 p {
+    margin: 5px 0 0;
+    color: gray;
+}
+
+@media (max-width: 600px) {
+    .Profile-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+a {
+    color: #632163;
+    text-decoration: underline;
+}
+ .main-2 {
+    background-color: rgb(254, 249, 242);
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    gap:90px;
+    margin-bottom: 20px;
+    flex-direction: column;
+ }
+
+ .main-2-Box1 {
+    width: 600px;
+    height: 180px;
+    display: flex;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    padding: 10px;
+    }
+
+ .main-2-Box1-img-1 img{
+    width: 200px;
+    height:140px;
+    padding: 10px;
+ }
+
+ .main-2-Box1-deatails-icons {
+    display:flex;
+    justify-content: space-between;
+    padding-top: 10px;
+ }
+.main-2-Box1-deatails-icons-star {
+    font-size: 10px;
+    color: rgba(255, 50, 50);
+}
+
+.main-2-Box1-deatails-icons-heart {
+    color: red;
+    padding-right: 10px;
+}
+ .main-2-Box1-deatails-info-1 {
+    font-weight: 600;
+    font-size: 20px;
+ }
+ .main-2-Box1-deatails-info-2 {
+    font-size: 12px;
+    font-weight: 300;
+ }
+
+ .main-2-Box1-img-2 img{
+    width: 40px;
+    height: 40px;
+ }
+ .main-2-Box1-cost-deatails{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5px;
+ }
+
+ .main-2-Box1-cost {
+    display: flex;
+    gap:10px;
+ }
+ .main-2-Box1-cost-1 {
+    font-weight: 700;
+ }
+ .main-2-Box1-cost-2 {
+    font-weight: 300;
+ }
+ .main-2-Box1-View{
+    padding-right:10px;
+ }
+ .main-2-Box1-View button{
+   background-color: rgb(9, 197, 197);
+   color: #fff;
+   border: 0;
+   padding-left: 40px;
+   padding-right: 40px;
+   font-size: 13px;
+   height: 30px;
+ }
+ 
+ .main-2-Box2 {
+    width: 600px;
+    height: 180px;
+    display: flex;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    padding: 10px;
+ }

@@ -1,0 +1,116 @@
+h2 {
+    text-align: center;
+}
+.main {
+    height: 80vh;
+    background-image: url("../img copy/bg.png");
+    background-size: cover;
+    background-position: center bottom;
+    background-attachment: fixed;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main::before {
+   content: "";
+   position:absolute;
+   inset: 0;
+   background: rgba(0, 0, 0, 0.4);
+}
+
+.main-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding: 30px;
+    align-items: center;
+}
+
+
+.main h2 {
+    color: #f6f6fa;
+    
+}
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-right:10px;
+    border: 1px solid #f5f1f1;
+    width: 30rem;
+    height:35px;
+    margin: 0 auto;
+    background-color: rgba(79, 78, 78, 0.895);
+    box-shadow: 0 0 1px rgb(115, 224, 217);
+    transition: box-shadow 0.3s;
+}
+
+.search-container:hover {
+    box-shadow: 0 0 5px rgb(94, 211, 204) ;
+}
+.search-container input {
+    width: 100%;
+    height: 35px;
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+.search-container i {
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 10px;
+    color: white;
+}
+
+.Cities-content {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.circle-card {
+    width: 150px;
+    height: 150px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    gap:25px;
+    align-items: center;
+    justify-content:center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.Cities {
+    padding: 80px 130px;
+}
+.circle-card img {
+    width: 60%;
+    height: auto;
+}
+
+.circle-card:hover {
+   transform: translateY(-6px);
+   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+   
+}
+
+.signup-card {
+    border-radius: 10px;
+}
+
+.input-group-text {
+    background: #f1f1f1;
+    border:none;
+}
+
+.form-control {
+    border-left: none;
+}
+
+.modal-body {
+    padding: 25px;
+}
